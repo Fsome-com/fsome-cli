@@ -1,0 +1,48 @@
+{
+  "name": "@fsome/cli",
+  "version": "1.0.0",
+  "description": "Command line for FSOME: find and enrich B2B contacts and companies, and read funding, acquisition and leadership signals.",
+  "license": "MIT",
+  "author": "FSOME Team <support@fsome.com>",
+  "homepage": "https://fsome.com/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fsome-com/fsome-cli.git"
+  },
+  "bugs": {
+    "email": "support@fsome.com"
+  },
+  "keywords": [
+    "fsome",
+    "b2b",
+    "contacts",
+    "enrichment",
+    "prospecting",
+    "funding",
+    "cli",
+    "sales"
+  ],
+  "type": "module",
+  "bin": {
+    "fsome": "dist/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "ajv": "^8.17.1",
+    "typescript": "^5.9.3"
+  }
+}
